@@ -47,13 +47,14 @@ iobroker add statistics
 
 ## Changelog
 
-### **WORK IN PROGRESS**
-- (copilot) Adapter requires node.js >= 22.19.0 now
-* (GermanBluefox) Added options to ignore values below/above a limit (#486)
 <!--
 	Placeholder for the next version (at the beginning of the line):
 	### __WORK IN PROGRESS__
 -->
+### **WORK IN PROGRESS**
+* (copilot) Adapter requires node.js >= 22.19.0 now
+* (GermanBluefox) Added options to ignore values below/above a limit (#486)
+
 ### 5.0.0 (2026-06-02)
 * (copilot) Adapter requires node.js >= 22 now
 * (copilot) Adapter requires admin >= 7.7.22 now
@@ -66,7 +67,6 @@ iobroker add statistics
 NodeJS >= 20.x and js-controller >= 6 is required
 
 ### 3.1.0 (2024-11-18)
-
 * (@simatec) Added responsive jsonConfig
 * (@klein0r) Copy unit of source state to all statistic states
 
