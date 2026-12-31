@@ -52,7 +52,7 @@ iobroker add statistics
 	### __WORK IN PROGRESS__
 -->
 ### **WORK IN PROGRESS**
-* (copilot) Adapter requires node.js >= 22.19.0 now
+- (copilot) Adapter requires node.js >= 22.22.2 now
 * (GermanBluefox) Added options to ignore values below/above a limit (#486)
 
 ### 5.0.0 (2026-06-02)
